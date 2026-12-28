@@ -1,0 +1,2038 @@
+ChurnLogId,CustomerId,ChurnDate,ChurnReason,ReasonSource,ClosedBy,ClosureChannel
+CHN00001,15583840,1/12/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN00002,15666270,1/12/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00003,15810075,1/12/2025,Relocation,Exit Survey,Customer,Branch
+CHN00004,15569641,1/13/2025,High Fees,Branch Form,Customer,Mobile App
+CHN00005,15570601,1/13/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00006,15566378,1/14/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00007,15589475,1/14/2025,Life Event/Financial Need,Call Center Note,Customer,Mobile App
+CHN00008,15634891,1/14/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN00009,15664754,1/14/2025,High Fees,Exit Survey,Customer,Call Center
+CHN00010,15687329,1/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00011,15735246,1/14/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00012,15777797,1/14/2025,High Fees,Exit Survey,Customer,Call Center
+CHN00013,15813412,1/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00014,15614103,1/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00015,15704788,1/15/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00016,15758116,1/15/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00017,15791533,1/15/2025,Fraud/Security Incident,Branch Form,Customer,Online Banking
+CHN00018,15625092,1/16/2025,Poor Service,Branch Form,Customer,Branch
+CHN00019,15806027,1/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00020,15573851,1/17/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN00021,15575759,1/17/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00022,15576196,1/17/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00023,15648489,1/17/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00024,15651052,1/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00025,15750867,1/17/2025,Relocation,Branch Form,Customer,Branch
+CHN00026,15771270,1/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00027,15784180,1/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00028,15635364,1/20/2025,High Fees,Exit Survey,Customer,Call Center
+CHN00029,15670584,1/20/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00030,15705448,1/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00031,15708265,1/20/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00032,15718057,1/20/2025,Life Event/Financial Need,Call Center Note,Customer,Online Banking
+CHN00033,15570060,1/21/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00034,15671534,1/21/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00035,15672012,1/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00036,15689980,1/21/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00037,15755178,1/21/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN00038,15796813,1/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00039,15815490,1/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00040,15592412,1/22/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00041,15680449,1/22/2025,Fraud/Security Incident,Call Center Note,Customer,Online Banking
+CHN00042,15738715,1/22/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN00043,15772896,1/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00044,15785367,1/22/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00045,15690021,1/23/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00046,15727299,1/23/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN00047,15576935,1/24/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00048,15603914,1/24/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00049,15761950,1/24/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00050,15794048,1/25/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00051,15684196,1/26/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00052,15769412,1/26/2025,Relocation,Branch Form,Customer,Branch
+CHN00053,15814468,1/26/2025,Life Event/Financial Need,Branch Form,Customer,Mobile App
+CHN00054,15569917,1/27/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN00055,15806771,1/27/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00056,15626612,1/28/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN00057,15681878,1/28/2025,High Fees,Branch Form,Customer,Mobile App
+CHN00058,15716608,1/28/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00059,15574213,2/12/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00060,15581626,2/12/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN00061,15687372,2/12/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00062,15717191,2/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00063,15729771,2/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00064,15732202,2/12/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00065,15658067,2/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN00066,15672754,2/13/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00067,15750447,2/13/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00068,15769703,2/13/2025,High Fees,Branch Form,Customer,Online Banking
+CHN00069,15634974,2/14/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00070,15642041,2/14/2025,Product Complexity,Branch Form,Customer,Branch
+CHN00071,15720511,2/14/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00072,15727384,2/14/2025,High Fees,Call Center Note,Customer,Call Center
+CHN00073,15806956,2/14/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN00074,15580956,2/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00075,15596552,2/15/2025,Poor Service,Branch Form,Customer,Branch
+CHN00076,15627665,2/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00077,15637753,2/15/2025,Poor Service,Branch Form,Customer,Branch
+CHN00078,15655213,2/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00079,15663933,2/15/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00080,15680517,2/15/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00081,15798844,2/15/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00082,15804394,2/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00083,15572038,2/16/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00084,15573171,2/16/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00085,15775192,2/16/2025,Relocation,Exit Survey,Customer,Call Center
+CHN00086,15569248,2/17/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00087,15637476,2/17/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN00088,15666055,2/17/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00089,15675896,2/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00090,15765173,2/17/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN00091,15573599,2/18/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00092,15588904,2/18/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN00093,15606887,2/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00094,15711716,2/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00095,15746674,2/18/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00096,15576644,2/19/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00097,15625501,2/19/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN00098,15632503,2/19/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00099,15759066,2/19/2025,High Fees,Call Center Note,Customer,Branch
+CHN00100,15764033,2/19/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00101,15621550,2/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00102,15623712,2/20/2025,Relocation,Call Center Note,Customer,Branch
+CHN00103,15681332,2/20/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00104,15775318,2/20/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00105,15624744,2/21/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00106,15627847,2/21/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00107,15629323,2/21/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN00108,15641688,2/21/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00109,15660417,2/21/2025,High Fees,Call Center Note,Customer,Branch
+CHN00110,15663161,2/21/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00111,15687153,2/21/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN00112,15725794,2/21/2025,Relocation,Branch Form,Customer,Branch
+CHN00113,15726103,2/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00114,15603096,2/22/2025,Relocation,Call Center Note,Customer,Mobile App
+CHN00115,15605916,2/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00116,15622478,2/22/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00117,15623063,2/22/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00118,15629677,2/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00119,15689886,2/22/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN00120,15712813,2/22/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00121,15768451,2/22/2025,Poor Service,Branch Form,Customer,Branch
+CHN00122,15585888,2/23/2025,Fraud/Security Incident,Branch Form,Customer,Branch
+CHN00123,15603764,2/23/2025,Fraud/Security Incident,Call Center Note,Customer,Branch
+CHN00124,15700854,2/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00125,15776596,2/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00126,15602735,2/24/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00127,15635034,2/24/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00128,15693771,2/24/2025,Relocation,Call Center Note,Customer,Branch
+CHN00129,15697100,2/24/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00130,15710366,2/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00131,15569079,2/25/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00132,15571415,2/25/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN00133,15577078,2/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00134,15599126,2/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00135,15635964,2/25/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00136,15669011,2/25/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00137,15636023,2/26/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00138,15677288,2/26/2025,High Fees,Branch Form,Customer,Branch
+CHN00139,15740223,2/26/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00140,15586523,2/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00141,15631240,2/27/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00142,15636592,2/27/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00143,15664432,2/27/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00144,15679145,2/27/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00145,15743293,2/27/2025,Product Complexity,Branch Form,Customer,Branch
+CHN00146,15785490,2/27/2025,Relocation,Call Center Note,Customer,Branch
+CHN00147,15596181,2/28/2025,Poor Service,Branch Form,Customer,Branch
+CHN00148,15700263,2/28/2025,Switched Primary Bank,Branch Form,Customer,Call Center
+CHN00149,15717489,2/28/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00150,15743490,2/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00151,15745605,2/28/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00152,15582519,3/12/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00153,15610383,3/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00154,15703793,3/12/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00155,15740345,3/12/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00156,15785352,3/12/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00157,15799635,3/12/2025,High Fees,Exit Survey,Customer,Branch
+CHN00158,15581893,3/13/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00159,15627360,3/13/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00160,15679249,3/13/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00161,15699247,3/13/2025,Relocation,Exit Survey,Customer,Branch
+CHN00162,15702801,3/13/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00163,15713483,3/13/2025,Poor Service,Branch Form,Customer,Call Center
+CHN00164,15725141,3/13/2025,High Fees,Exit Survey,Customer,Branch
+CHN00165,15739858,3/13/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN00166,15747757,3/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00167,15753174,3/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00168,15783007,3/13/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN00169,15803538,3/13/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00170,15803689,3/13/2025,Relocation,Call Center Note,Customer,Branch
+CHN00171,15594898,3/14/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN00172,15749951,3/14/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN00173,15751491,3/14/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00174,15775590,3/14/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN00175,15806467,3/14/2025,High Fees,Exit Survey,Customer,Branch
+CHN00176,15588080,3/15/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00177,15633213,3/15/2025,High Fees,Branch Form,Customer,Branch
+CHN00178,15644833,3/15/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00179,15661903,3/15/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00180,15690647,3/15/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00181,15703728,3/15/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00182,15712483,3/15/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00183,15595303,3/16/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00184,15682268,3/16/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00185,15690733,3/16/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00186,15806389,3/16/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00187,15569098,3/17/2025,Relocation,Call Center Note,Customer,Branch
+CHN00188,15608653,3/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN00189,15611430,3/17/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00190,15647008,3/17/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN00191,15734524,3/17/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN00192,15760216,3/17/2025,Fraud/Security Incident,Call Center Note,Customer,Mobile App
+CHN00193,15762716,3/17/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00194,15607263,3/18/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00195,15651883,3/18/2025,Poor Service,Branch Form,Customer,Branch
+CHN00196,15664555,3/18/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN00197,15668669,3/18/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00198,15700460,3/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00199,15718242,3/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN00200,15732281,3/18/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00201,15809320,3/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00202,15572182,3/19/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00203,15586264,3/19/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00204,15629338,3/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00205,15643630,3/19/2025,Relocation,Exit Survey,Customer,Call Center
+CHN00206,15676404,3/19/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00207,15678944,3/19/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00208,15684316,3/19/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00209,15701687,3/19/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00210,15718893,3/19/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00211,15732943,3/19/2025,High Fees,Call Center Note,Customer,Branch
+CHN00212,15768342,3/19/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00213,15796910,3/19/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00214,15569274,3/20/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN00215,15647898,3/20/2025,High Fees,Branch Form,Customer,Branch
+CHN00216,15669301,3/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00217,15690546,3/20/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN00218,15758372,3/20/2025,Relocation,Exit Survey,Customer,Call Center
+CHN00219,15762729,3/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00220,15776454,3/20/2025,Fraud/Security Incident,Exit Survey,Customer,Online Banking
+CHN00221,15569571,3/21/2025,High Fees,Call Center Note,Customer,Call Center
+CHN00222,15596013,3/21/2025,Life Event/Financial Need,Call Center Note,Customer,Mobile App
+CHN00223,15609618,3/21/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00224,15624993,3/21/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00225,15627352,3/21/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00226,15689598,3/21/2025,High Fees,Exit Survey,Customer,Branch
+CHN00227,15704053,3/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00228,15734008,3/21/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00229,15736126,3/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00230,15743498,3/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00231,15756321,3/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00232,15761670,3/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00233,15574830,3/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00234,15618774,3/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00235,15645404,3/22/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00236,15647842,3/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00237,15664860,3/22/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00238,15697360,3/22/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN00239,15762418,3/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00240,15805690,3/22/2025,Fraud/Security Incident,Call Center Note,Customer,Mobile App
+CHN00241,15814690,3/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00242,15613048,3/23/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00243,15666711,3/23/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN00244,15687421,3/23/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00245,15706557,3/23/2025,Fraud/Security Incident,Branch Form,Customer,Branch
+CHN00246,15730044,3/23/2025,Switched Primary Bank,Branch Form,Customer,Online Banking
+CHN00247,15734711,3/23/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00248,15740442,3/23/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00249,15787756,3/23/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00250,15804142,3/23/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00251,15589449,3/24/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN00252,15590337,3/24/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN00253,15629244,3/24/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00254,15640409,3/24/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN00255,15670646,3/24/2025,High Fees,Call Center Note,Customer,Branch
+CHN00256,15682421,3/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00257,15689786,3/24/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00258,15711789,3/24/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00259,15792650,3/24/2025,Life Event/Financial Need,Call Center Note,Customer,Mobile App
+CHN00260,15796957,3/24/2025,Product Complexity,Call Center Note,Customer,Online Banking
+CHN00261,15812262,3/24/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00262,15573628,3/25/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00263,15603880,3/25/2025,Poor Service,Branch Form,Customer,Call Center
+CHN00264,15615430,3/25/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00265,15617052,3/25/2025,High Fees,Call Center Note,Customer,Call Center
+CHN00266,15643916,3/25/2025,High Fees,Exit Survey,Customer,Call Center
+CHN00267,15650538,3/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00268,15710087,3/25/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN00269,15788480,3/25/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00270,15577313,3/26/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00271,15638882,3/26/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00272,15638989,3/26/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00273,15646810,3/26/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00274,15655123,3/26/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00275,15780989,3/26/2025,Poor Service,Branch Form,Customer,Call Center
+CHN00276,15568006,3/27/2025,High Fees,Call Center Note,Customer,Branch
+CHN00277,15654457,3/27/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00278,15730038,3/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00279,15795759,3/27/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00280,15629078,3/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00281,15641175,3/28/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00282,15651533,3/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00283,15684461,3/28/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00284,15698716,3/28/2025,Life Event/Financial Need,Call Center Note,Customer,Call Center
+CHN00285,15742798,3/28/2025,Relocation,Exit Survey,Customer,Online Banking
+CHN00286,15757867,3/28/2025,Life Event/Financial Need,Call Center Note,Customer,Online Banking
+CHN00287,15592925,4/12/2025,Product Complexity,Branch Form,Customer,Online Banking
+CHN00288,15659931,4/12/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00289,15662291,4/12/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN00290,15721460,4/12/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00291,15733234,4/12/2025,High Fees,Call Center Note,Customer,Branch
+CHN00292,15779182,4/12/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00293,15606397,4/13/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00294,15622217,4/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00295,15638607,4/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00296,15644796,4/13/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00297,15681476,4/13/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00298,15690743,4/13/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00299,15714981,4/13/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00300,15737025,4/13/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00301,15745250,4/13/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00302,15757408,4/13/2025,Relocation,Exit Survey,Customer,Branch
+CHN00303,15784761,4/13/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN00304,15601594,4/14/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00305,15609653,4/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00306,15649150,4/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN00307,15661821,4/14/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00308,15674720,4/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN00309,15689081,4/14/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00310,15716491,4/14/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00311,15745266,4/14/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00312,15758901,4/14/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00313,15772482,4/14/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00314,15807900,4/14/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN00315,15577359,4/15/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00316,15653347,4/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00317,15685372,4/15/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN00318,15686936,4/15/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00319,15701280,4/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00320,15706071,4/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00321,15710164,4/15/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00322,15723299,4/15/2025,Poor Service,Branch Form,Customer,Branch
+CHN00323,15747168,4/15/2025,High Fees,Call Center Note,Customer,Branch
+CHN00324,15796230,4/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00325,15806438,4/15/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00326,15814816,4/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00327,15662488,4/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN00328,15794171,4/16/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN00329,15800062,4/16/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN00330,15812272,4/16/2025,Product Complexity,Branch Form,Customer,Online Banking
+CHN00331,15607347,4/17/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00332,15609735,4/17/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00333,15653275,4/17/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN00334,15677336,4/17/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00335,15682868,4/17/2025,Poor Service,Branch Form,Customer,Branch
+CHN00336,15694860,4/17/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00337,15751748,4/17/2025,High Fees,Exit Survey,Customer,Branch
+CHN00338,15784958,4/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN00339,15573888,4/18/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN00340,15600975,4/18/2025,High Fees,Call Center Note,Customer,Branch
+CHN00341,15605286,4/18/2025,High Fees,Branch Form,Customer,Call Center
+CHN00342,15654733,4/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00343,15681007,4/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00344,15728456,4/18/2025,Relocation,Call Center Note,Customer,Mobile App
+CHN00345,15788215,4/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00346,15791944,4/18/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00347,15574068,4/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00348,15596175,4/19/2025,Life Event/Financial Need,Exit Survey,Customer,Mobile App
+CHN00349,15610686,4/19/2025,Life Event/Financial Need,Branch Form,Customer,Call Center
+CHN00350,15643487,4/19/2025,High Fees,Exit Survey,Customer,Branch
+CHN00351,15646091,4/19/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00352,15737452,4/19/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00353,15566312,4/20/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00354,15576824,4/20/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00355,15578671,4/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN00356,15619653,4/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00357,15659694,4/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00358,15733247,4/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN00359,15737814,4/20/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00360,15747288,4/20/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00361,15792228,4/20/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00362,15793890,4/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN00363,15664849,4/21/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00364,15668323,4/21/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN00365,15669782,4/21/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN00366,15672152,4/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00367,15713845,4/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00368,15726791,4/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00369,15730688,4/21/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00370,15754796,4/21/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN00371,15570835,4/22/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN00372,15584532,4/22/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN00373,15651352,4/22/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00374,15684951,4/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00375,15692744,4/22/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN00376,15720583,4/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00377,15730394,4/22/2025,High Fees,Branch Form,Customer,Call Center
+CHN00378,15781802,4/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00379,15788723,4/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00380,15791700,4/22/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00381,15797219,4/22/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00382,15582325,4/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00383,15663706,4/23/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00384,15664615,4/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00385,15684960,4/23/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00386,15734649,4/23/2025,Relocation,Call Center Note,Customer,Branch
+CHN00387,15755196,4/23/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00388,15755731,4/23/2025,High Fees,Branch Form,Customer,Mobile App
+CHN00389,15766044,4/23/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00390,15616530,4/24/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00391,15654577,4/24/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00392,15771573,4/24/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00393,15578603,4/25/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00394,15645323,4/25/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00395,15664339,4/25/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00396,15665180,4/25/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00397,15773221,4/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00398,15781553,4/25/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00399,15586976,4/26/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00400,15589698,4/26/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00401,15601787,4/26/2025,Fraud/Security Incident,Call Center Note,Customer,Branch
+CHN00402,15602647,4/26/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN00403,15656148,4/26/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN00404,15658057,4/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00405,15719348,4/26/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN00406,15726931,4/26/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00407,15813159,4/26/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00408,15640846,4/27/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN00409,15649024,4/27/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00410,15676242,4/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN00411,15718281,4/27/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00412,15724223,4/27/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN00413,15737104,4/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00414,15796313,4/27/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00415,15799910,4/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00416,15592104,4/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN00417,15613854,4/28/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00418,15642821,4/28/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN00419,15648681,4/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00420,15663438,4/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00421,15786196,4/28/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN00422,15797276,4/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN00423,15581440,5/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00424,15590349,5/12/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00425,15594408,5/12/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN00426,15611331,5/12/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN00427,15613886,5/12/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00428,15627840,5/12/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00429,15628972,5/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00430,15634602,5/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00431,15715907,5/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00432,15732437,5/12/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00433,15756610,5/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00434,15797160,5/12/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00435,15591698,5/13/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00436,15620756,5/13/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN00437,15663410,5/13/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00438,15667438,5/13/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00439,15744327,5/13/2025,Poor Service,Branch Form,Customer,Branch
+CHN00440,15773792,5/13/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00441,15774250,5/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN00442,15791780,5/13/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00443,15808674,5/13/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00444,15810460,5/13/2025,High Fees,Exit Survey,Customer,Branch
+CHN00445,15811762,5/13/2025,Poor Service,Branch Form,Customer,Branch
+CHN00446,15594878,5/14/2025,Switched Primary Bank,Branch Form,Customer,Call Center
+CHN00447,15596984,5/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00448,15596992,5/14/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00449,15609824,5/14/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00450,15636428,5/14/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00451,15657342,5/14/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00452,15672374,5/14/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00453,15750684,5/14/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00454,15778155,5/14/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00455,15779176,5/14/2025,Product Complexity,Branch Form,Customer,Branch
+CHN00456,15596455,5/15/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00457,15612478,5/15/2025,High Fees,Exit Survey,Customer,Call Center
+CHN00458,15648933,5/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00459,15678146,5/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00460,15702095,5/15/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00461,15729238,5/15/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00462,15733973,5/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00463,15738088,5/15/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00464,15775703,5/15/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00465,15790204,5/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00466,15802758,5/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00467,15585067,5/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00468,15587611,5/16/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00469,15640258,5/16/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN00470,15686242,5/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00471,15694821,5/16/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00472,15700801,5/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN00473,15715047,5/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN00474,15727177,5/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN00475,15748797,5/16/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00476,15751392,5/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00477,15769353,5/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00478,15776780,5/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN00479,15783225,5/16/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00480,15792305,5/16/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00481,15800746,5/16/2025,High Fees,Call Center Note,Customer,Branch
+CHN00482,15806318,5/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00483,15608344,5/17/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00484,15610972,5/17/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN00485,15616221,5/17/2025,Switched Primary Bank,Branch Form,Customer,Online Banking
+CHN00486,15628886,5/17/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN00487,15641994,5/17/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00488,15642002,5/17/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00489,15651664,5/17/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00490,15657107,5/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN00491,15671293,5/17/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN00492,15684181,5/17/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN00493,15684395,5/17/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN00494,15697441,5/17/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00495,15771409,5/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN00496,15792064,5/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00497,15792328,5/17/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00498,15796334,5/17/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00499,15591286,5/18/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00500,15592229,5/18/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00501,15594612,5/18/2025,High Fees,Call Center Note,Customer,Branch
+CHN00502,15624180,5/18/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN00503,15638610,5/18/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00504,15644174,5/18/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00505,15645200,5/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00506,15654673,5/18/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN00507,15679818,5/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00508,15684801,5/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00509,15714062,5/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00510,15726490,5/18/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00511,15746203,5/18/2025,Poor Service,Branch Form,Customer,Branch
+CHN00512,15749583,5/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00513,15749905,5/18/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN00514,15793049,5/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00515,15795224,5/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00516,15566211,5/19/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00517,15635660,5/19/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00518,15641413,5/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00519,15651022,5/19/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN00520,15657306,5/19/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00521,15688880,5/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00522,15713354,5/19/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00523,15753840,5/19/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00524,15764866,5/19/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN00525,15782181,5/19/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00526,15790455,5/19/2025,Relocation,Exit Survey,Customer,Branch
+CHN00527,15796115,5/19/2025,High Fees,Exit Survey,Customer,Call Center
+CHN00528,15566251,5/20/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00529,15591036,5/20/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00530,15632665,5/20/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00531,15683625,5/20/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00532,15711843,5/20/2025,Product Complexity,Call Center Note,Customer,Mobile App
+CHN00533,15728838,5/20/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00534,15731815,5/20/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN00535,15768367,5/20/2025,Poor Service,Branch Form,Customer,Call Center
+CHN00536,15789974,5/20/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00537,15791279,5/20/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00538,15794566,5/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00539,15812241,5/20/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00540,15574761,5/21/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN00541,15578799,5/21/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00542,15585362,5/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00543,15593782,5/21/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN00544,15604706,5/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00545,15616454,5/21/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00546,15642098,5/21/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN00547,15653572,5/21/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN00548,15683339,5/21/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00549,15693199,5/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00550,15698528,5/21/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00551,15711028,5/21/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00552,15812198,5/21/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00553,15623202,5/22/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN00554,15691004,5/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00555,15693376,5/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00556,15717286,5/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00557,15727353,5/22/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00558,15732270,5/22/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00559,15796111,5/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00560,15803749,5/22/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00561,15585367,5/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00562,15588944,5/23/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00563,15602280,5/23/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00564,15610416,5/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00565,15617482,5/23/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN00566,15623219,5/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00567,15661473,5/23/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00568,15676895,5/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00569,15737998,5/23/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00570,15742272,5/23/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00571,15771299,5/23/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00572,15782736,5/23/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00573,15785654,5/23/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00574,15814092,5/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00575,15594456,5/24/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00576,15600399,5/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00577,15609704,5/24/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00578,15612064,5/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00579,15624519,5/24/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00580,15675926,5/24/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00581,15802071,5/24/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00582,15807609,5/24/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN00583,15809087,5/24/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00584,15579130,5/25/2025,Life Event/Financial Need,Branch Form,Customer,Mobile App
+CHN00585,15622985,5/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00586,15628674,5/25/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00587,15641389,5/25/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN00588,15682355,5/25/2025,High Fees,Call Center Note,Customer,Branch
+CHN00589,15698786,5/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00590,15703820,5/25/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00591,15706534,5/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00592,15718507,5/25/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00593,15736250,5/25/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00594,15768233,5/25/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00595,15641319,5/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00596,15664897,5/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00597,15719940,5/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00598,15753888,5/26/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00599,15755521,5/26/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00600,15763907,5/26/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00601,15783883,5/26/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00602,15806570,5/26/2025,Poor Service,Branch Form,Customer,Branch
+CHN00603,15583456,5/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN00604,15635116,5/27/2025,Life Event/Financial Need,Call Center Note,Customer,Call Center
+CHN00605,15643865,5/27/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00606,15673984,5/27/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00607,15694376,5/27/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00608,15702298,5/27/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00609,15707322,5/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00610,15769596,5/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN00611,15815316,5/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN00612,15572547,5/28/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00613,15591169,5/28/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00614,15593736,5/28/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN00615,15610900,5/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN00616,15643770,5/28/2025,High Fees,Exit Survey,Customer,Branch
+CHN00617,15658052,5/28/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00618,15662501,5/28/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00619,15717770,5/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN00620,15761023,5/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00621,15811565,5/28/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00622,15811588,5/28/2025,Product Complexity,Branch Form,Customer,Branch
+CHN00623,15641158,6/12/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00624,15643967,6/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00625,15666295,6/12/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00626,15672447,6/12/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00627,15673372,6/12/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00628,15676571,6/12/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00629,15677105,6/12/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00630,15677310,6/12/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00631,15678727,6/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00632,15688963,6/12/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00633,15691906,6/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00634,15712849,6/12/2025,Poor Service,Branch Form,Customer,Branch
+CHN00635,15717328,6/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00636,15774854,6/12/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00637,15794056,6/12/2025,Product Complexity,Call Center Note,Customer,Mobile App
+CHN00638,15807525,6/12/2025,Fraud/Security Incident,Exit Survey,Customer,Mobile App
+CHN00639,15591985,6/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN00640,15689514,6/13/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00641,15692416,6/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00642,15714466,6/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN00643,15743236,6/13/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00644,15771668,6/13/2025,Poor Service,Branch Form,Customer,Branch
+CHN00645,15798256,6/13/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00646,15808526,6/13/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00647,15638355,6/14/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN00648,15644994,6/14/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00649,15677804,6/14/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN00650,15684173,6/14/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN00651,15694566,6/14/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN00652,15696674,6/14/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00653,15704160,6/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN00654,15707602,6/14/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00655,15709252,6/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN00656,15709474,6/14/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00657,15768471,6/14/2025,Poor Service,Branch Form,Customer,Branch
+CHN00658,15771742,6/14/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00659,15800287,6/14/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN00660,15801218,6/14/2025,Relocation,Call Center Note,Customer,Online Banking
+CHN00661,15603749,6/15/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00662,15608338,6/15/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN00663,15619514,6/15/2025,Fraud/Security Incident,Branch Form,Customer,Mobile App
+CHN00664,15623369,6/15/2025,Life Event/Financial Need,Call Center Note,Customer,Online Banking
+CHN00665,15635870,6/15/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00666,15732266,6/15/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN00667,15755077,6/15/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00668,15768072,6/15/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00669,15777045,6/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00670,15777901,6/15/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00671,15780805,6/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00672,15784923,6/15/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN00673,15789097,6/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00674,15585100,6/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00675,15598086,6/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN00676,15675518,6/16/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN00677,15675854,6/16/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00678,15682048,6/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN00679,15694444,6/16/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN00680,15701602,6/16/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00681,15729557,6/16/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00682,15757541,6/16/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00683,15815626,6/16/2025,High Fees,Branch Form,Customer,Online Banking
+CHN00684,15576550,6/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN00685,15584090,6/17/2025,Relocation,Branch Form,Customer,Online Banking
+CHN00686,15590234,6/17/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00687,15605000,6/17/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00688,15635942,6/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00689,15642345,6/17/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00690,15650442,6/17/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00691,15651983,6/17/2025,High Fees,Call Center Note,Customer,Call Center
+CHN00692,15661275,6/17/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00693,15763029,6/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00694,15774857,6/17/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00695,15793949,6/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00696,15808175,6/17/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00697,15576216,6/18/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00698,15580914,6/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00699,15589793,6/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00700,15601410,6/18/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN00701,15615296,6/18/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00702,15659327,6/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00703,15683053,6/18/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00704,15694200,6/18/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00705,15697844,6/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00706,15708534,6/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00707,15729489,6/18/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00708,15758606,6/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00709,15776947,6/18/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00710,15793311,6/18/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN00711,15795275,6/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00712,15615126,6/19/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00713,15649616,6/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00714,15664610,6/19/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00715,15676937,6/19/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00716,15681026,6/19/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00717,15684548,6/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00718,15691104,6/19/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00719,15723318,6/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00720,15737556,6/19/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN00721,15797165,6/19/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00722,15807269,6/19/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN00723,15608406,6/20/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN00724,15631070,6/20/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN00725,15658716,6/20/2025,High Fees,Exit Survey,Customer,Call Center
+CHN00726,15674678,6/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN00727,15755638,6/20/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN00728,15778410,6/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00729,15784042,6/20/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00730,15571869,6/21/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN00731,15593425,6/21/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00732,15636736,6/21/2025,Relocation,Call Center Note,Customer,Branch
+CHN00733,15657529,6/21/2025,Fraud/Security Incident,Branch Form,Customer,Mobile App
+CHN00734,15681410,6/21/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00735,15732643,6/21/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00736,15756920,6/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00737,15794142,6/21/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN00738,15805704,6/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00739,15806230,6/21/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00740,15577515,6/22/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00741,15583371,6/22/2025,High Fees,Branch Form,Customer,Branch
+CHN00742,15599860,6/22/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00743,15609758,6/22/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00744,15709920,6/22/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN00745,15720943,6/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00746,15725679,6/22/2025,Life Event/Financial Need,Exit Survey,Customer,Mobile App
+CHN00747,15778368,6/22/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00748,15784000,6/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00749,15798424,6/22/2025,Poor Service,Branch Form,Customer,Branch
+CHN00750,15582116,6/23/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00751,15595728,6/23/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00752,15611186,6/23/2025,Life Event/Financial Need,Call Center Note,Customer,Online Banking
+CHN00753,15612966,6/23/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00754,15629273,6/23/2025,Poor Service,Branch Form,Customer,Branch
+CHN00755,15634844,6/23/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00756,15768495,6/23/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00757,15791102,6/23/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00758,15597602,6/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00759,15602731,6/24/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00760,15634968,6/24/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00761,15671137,6/24/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00762,15761497,6/24/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00763,15775761,6/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00764,15785024,6/24/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00765,15803947,6/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00766,15808044,6/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00767,15588695,6/25/2025,Fraud/Security Incident,Exit Survey,Customer,Online Banking
+CHN00768,15608541,6/25/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00769,15609623,6/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00770,15617065,6/25/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00771,15655436,6/25/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00772,15720071,6/25/2025,Relocation,Exit Survey,Customer,Branch
+CHN00773,15730287,6/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00774,15730759,6/25/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN00775,15743411,6/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00776,15754443,6/25/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00777,15782454,6/25/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00778,15805260,6/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00779,15814846,6/25/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00780,15577587,6/26/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN00781,15589572,6/26/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN00782,15646764,6/26/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00783,15669589,6/26/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00784,15696301,6/26/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00785,15722731,6/26/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN00786,15764916,6/26/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00787,15571305,6/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN00788,15593499,6/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN00789,15636999,6/27/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00790,15654000,6/27/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN00791,15699415,6/27/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00792,15721582,6/27/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00793,15723008,6/27/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00794,15740527,6/27/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00795,15774882,6/27/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00796,15568573,6/28/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00797,15570002,6/28/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00798,15597968,6/28/2025,Poor Service,Branch Form,Customer,Branch
+CHN00799,15603111,6/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN00800,15605279,6/28/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00801,15660429,6/28/2025,Switched Primary Bank,Branch Form,Customer,Call Center
+CHN00802,15723263,6/28/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN00803,15738267,6/28/2025,Relocation,Call Center Note,Customer,Call Center
+CHN00804,15772650,6/28/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00805,15779947,6/28/2025,Switched Primary Bank,Branch Form,Customer,Call Center
+CHN00806,15791958,6/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN00807,15799859,6/28/2025,Life Event/Financial Need,Exit Survey,Customer,Mobile App
+CHN00808,15813067,6/28/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN00809,15577771,7/12/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN00810,15654456,7/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00811,15766427,7/12/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00812,15770039,7/12/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00813,15810418,7/12/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00814,15591915,7/13/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN00815,15602010,7/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00816,15603851,7/13/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN00817,15622033,7/13/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00818,15629575,7/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00819,15645847,7/13/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN00820,15672432,7/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN00821,15722010,7/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00822,15763256,7/13/2025,Poor Service,Branch Form,Customer,Branch
+CHN00823,15766288,7/13/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00824,15569590,7/14/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN00825,15571193,7/14/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00826,15578865,7/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN00827,15616213,7/14/2025,Life Event/Financial Need,Branch Form,Customer,Online Banking
+CHN00828,15658889,7/14/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00829,15673020,7/14/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00830,15684319,7/14/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00831,15755330,7/14/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN00832,15780909,7/14/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00833,15592716,7/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00834,15600392,7/15/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00835,15609998,7/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00836,15641416,7/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00837,15653251,7/15/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN00838,15658409,7/15/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN00839,15669664,7/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00840,15683403,7/15/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00841,15690169,7/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN00842,15768600,7/15/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00843,15783615,7/15/2025,High Fees,Call Center Note,Customer,Branch
+CHN00844,15587419,7/16/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00845,15630617,7/16/2025,Poor Service,Branch Form,Customer,Branch
+CHN00846,15682600,7/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00847,15743828,7/16/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN00848,15745295,7/16/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN00849,15758813,7/16/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00850,15786800,7/16/2025,Poor Service,Branch Form,Customer,Branch
+CHN00851,15788556,7/16/2025,Product Complexity,Branch Form,Customer,Branch
+CHN00852,15588614,7/17/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00853,15620981,7/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN00854,15624510,7/17/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00855,15679884,7/17/2025,High Fees,Call Center Note,Customer,Branch
+CHN00856,15711834,7/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00857,15727197,7/17/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00858,15752081,7/17/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN00859,15761554,7/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00860,15764170,7/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00861,15801559,7/17/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00862,15597896,7/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00863,15602797,7/18/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00864,15646720,7/18/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN00865,15665077,7/18/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN00866,15685309,7/18/2025,High Fees,Exit Survey,Customer,Branch
+CHN00867,15706163,7/18/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00868,15720371,7/18/2025,Poor Service,Branch Form,Customer,Branch
+CHN00869,15751158,7/18/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00870,15771942,7/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN00871,15772423,7/18/2025,High Fees,Exit Survey,Customer,Branch
+CHN00872,15785559,7/18/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00873,15791513,7/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00874,15584364,7/19/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN00875,15589017,7/19/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN00876,15605826,7/19/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN00877,15639077,7/19/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00878,15659092,7/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00879,15663987,7/19/2025,High Fees,Branch Form,Customer,Mobile App
+CHN00880,15664547,7/19/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00881,15673591,7/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00882,15687626,7/19/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00883,15697997,7/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00884,15707567,7/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00885,15752294,7/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN00886,15766017,7/19/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00887,15767264,7/19/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00888,15767729,7/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN00889,15770474,7/19/2025,High Fees,Branch Form,Customer,Branch
+CHN00890,15801411,7/19/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00891,15813113,7/19/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00892,15576683,7/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN00893,15612103,7/20/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN00894,15633352,7/20/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00895,15635396,7/20/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00896,15653937,7/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN00897,15668575,7/20/2025,Life Event/Financial Need,Call Center Note,Customer,Online Banking
+CHN00898,15700300,7/20/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00899,15718912,7/20/2025,Relocation,Exit Survey,Customer,Call Center
+CHN00900,15719426,7/20/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00901,15720919,7/20/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN00902,15725835,7/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN00903,15753847,7/20/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00904,15570932,7/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00905,15593795,7/21/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN00906,15643671,7/21/2025,Fraud/Security Incident,Call Center Note,Customer,Mobile App
+CHN00907,15662098,7/21/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00908,15697311,7/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00909,15738889,7/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00910,15746708,7/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN00911,15777907,7/21/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00912,15799358,7/21/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00913,15801904,7/21/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00914,15608588,7/22/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN00915,15625761,7/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00916,15652693,7/22/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00917,15677921,7/22/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00918,15679410,7/22/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN00919,15683503,7/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN00920,15787318,7/22/2025,High Fees,Branch Form,Customer,Branch
+CHN00921,15804962,7/22/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00922,15807163,7/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00923,15593128,7/23/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00924,15615207,7/23/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00925,15673877,7/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00926,15714485,7/23/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN00927,15745324,7/23/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00928,15797329,7/23/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00929,15801169,7/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN00930,15595426,7/24/2025,High Fees,Call Center Note,Customer,Branch
+CHN00931,15613630,7/24/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00932,15623630,7/24/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN00933,15627305,7/24/2025,High Fees,Exit Survey,Customer,Branch
+CHN00934,15640686,7/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00935,15677020,7/24/2025,High Fees,Exit Survey,Customer,Branch
+CHN00936,15691703,7/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00937,15692106,7/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN00938,15717984,7/24/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00939,15733888,7/24/2025,Poor Service,Branch Form,Customer,Branch
+CHN00940,15745083,7/24/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN00941,15745533,7/24/2025,High Fees,Call Center Note,Customer,Branch
+CHN00942,15751177,7/24/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00943,15771442,7/24/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00944,15570379,7/25/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00945,15570931,7/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00946,15589715,7/25/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN00947,15613102,7/25/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN00948,15640078,7/25/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00949,15693205,7/25/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00950,15699772,7/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00951,15715622,7/25/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN00952,15727490,7/25/2025,Life Event/Financial Need,Call Center Note,Customer,Call Center
+CHN00953,15729954,7/25/2025,Relocation,Call Center Note,Customer,Mobile App
+CHN00954,15778005,7/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN00955,15569432,7/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00956,15603942,7/26/2025,High Fees,Exit Survey,Customer,Branch
+CHN00957,15627232,7/26/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00958,15632118,7/26/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN00959,15683416,7/26/2025,High Fees,Branch Form,Customer,Mobile App
+CHN00960,15710012,7/26/2025,Poor Service,Call Center Note,Customer,Branch
+CHN00961,15720702,7/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00962,15727317,7/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00963,15754577,7/26/2025,High Fees,Branch Form,Customer,Branch
+CHN00964,15756272,7/26/2025,Life Event/Financial Need,Branch Form,Customer,Call Center
+CHN00965,15764431,7/26/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN00966,15807923,7/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN00967,15626147,7/27/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00968,15627298,7/27/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00969,15764604,7/27/2025,Product Complexity,Call Center Note,Customer,Online Banking
+CHN00970,15768163,7/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN00971,15769216,7/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00972,15771543,7/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00973,15775067,7/27/2025,Life Event/Financial Need,Exit Survey,Customer,Mobile App
+CHN00974,15775905,7/27/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN00975,15780432,7/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00976,15807563,7/27/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN00977,15568748,7/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN00978,15595592,7/28/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN00979,15597930,7/28/2025,Product Complexity,Branch Form,Customer,Branch
+CHN00980,15598982,7/28/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN00981,15603846,7/28/2025,Relocation,Exit Survey,Customer,Call Center
+CHN00982,15615456,7/28/2025,Poor Service,Exit Survey,Customer,Branch
+CHN00983,15636977,7/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN00984,15669783,7/28/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN00985,15670528,7/28/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN00986,15679770,7/28/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN00987,15737741,7/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00988,15792862,7/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN00989,15802741,7/28/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN00990,15814430,7/28/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN00991,15580579,8/12/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN00992,15626795,8/12/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN00993,15674148,8/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00994,15685947,8/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00995,15724623,8/12/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN00996,15733447,8/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN00997,15746333,8/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN00998,15758023,8/12/2025,High Fees,Branch Form,Customer,Branch
+CHN00999,15800514,8/12/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01000,15593976,8/13/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN01001,15599329,8/13/2025,Product Complexity,Branch Form,Customer,Branch
+CHN01002,15662337,8/13/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01003,15697424,8/13/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01004,15704442,8/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01005,15706815,8/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01006,15713463,8/13/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01007,15771417,8/13/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01008,15801942,8/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01009,15810829,8/13/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN01010,15573456,8/14/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01011,15577423,8/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01012,15588449,8/14/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01013,15605698,8/14/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01014,15618562,8/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01015,15619955,8/14/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01016,15644453,8/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01017,15703541,8/14/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01018,15720305,8/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01019,15721426,8/14/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01020,15727619,8/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01021,15743673,8/14/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01022,15745844,8/14/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01023,15781975,8/14/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN01024,15803121,8/14/2025,High Fees,Branch Form,Customer,Branch
+CHN01025,15803750,8/14/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01026,15809100,8/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01027,15566253,8/15/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01028,15569050,8/15/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01029,15573077,8/15/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01030,15616367,8/15/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01031,15641604,8/15/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN01032,15654390,8/15/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01033,15678572,8/15/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01034,15709117,8/15/2025,High Fees,Exit Survey,Customer,Branch
+CHN01035,15732438,8/15/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01036,15750778,8/15/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01037,15583548,8/16/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN01038,15609083,8/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01039,15613189,8/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01040,15657809,8/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01041,15674328,8/16/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01042,15680752,8/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01043,15725945,8/16/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01044,15747097,8/16/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN01045,15755678,8/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01046,15794360,8/16/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01047,15569666,8/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01048,15591512,8/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01049,15622631,8/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01050,15630725,8/17/2025,Relocation,Branch Form,Customer,Online Banking
+CHN01051,15640905,8/17/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01052,15668283,8/17/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN01053,15706005,8/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01054,15719302,8/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01055,15733872,8/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01056,15766355,8/17/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01057,15790810,8/17/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN01058,15798470,8/17/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01059,15799300,8/17/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01060,15585198,8/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01061,15586674,8/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01062,15611669,8/18/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01063,15628947,8/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01064,15639357,8/18/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN01065,15648800,8/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01066,15649033,8/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01067,15675337,8/18/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01068,15696373,8/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01069,15710365,8/18/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01070,15724848,8/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01071,15733261,8/18/2025,Relocation,Branch Form,Customer,Branch
+CHN01072,15737735,8/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01073,15741988,8/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01074,15752507,8/18/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01075,15773868,8/18/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01076,15811690,8/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01077,15577999,8/19/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01078,15579566,8/19/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01079,15595228,8/19/2025,High Fees,Call Center Note,Customer,Branch
+CHN01080,15597709,8/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01081,15607526,8/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01082,15627220,8/19/2025,Relocation,Call Center Note,Customer,Mobile App
+CHN01083,15686060,8/19/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01084,15735636,8/19/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01085,15748414,8/19/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01086,15756625,8/19/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01087,15781129,8/19/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01088,15782247,8/19/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01089,15798975,8/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01090,15799811,8/19/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01091,15801265,8/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01092,15813974,8/19/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01093,15590146,8/20/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01094,15655082,8/20/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01095,15665956,8/20/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01096,15668309,8/20/2025,Life Event/Financial Need,Branch Form,Customer,Mobile App
+CHN01097,15690188,8/20/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN01098,15690925,8/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01099,15736510,8/20/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN01100,15750638,8/20/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01101,15779522,8/20/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01102,15784844,8/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01103,15567063,8/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01104,15571778,8/21/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN01105,15578787,8/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01106,15580701,8/21/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01107,15584037,8/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01108,15588090,8/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01109,15593969,8/21/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01110,15616676,8/21/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01111,15620204,8/21/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01112,15668270,8/21/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01113,15722902,8/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01114,15729718,8/21/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01115,15789955,8/21/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01116,15578761,8/22/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01117,15594133,8/22/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01118,15598751,8/22/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01119,15599722,8/22/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01120,15601569,8/22/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01121,15623210,8/22/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01122,15639278,8/22/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN01123,15644692,8/22/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01124,15647965,8/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01125,15657535,8/22/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01126,15663164,8/22/2025,High Fees,Branch Form,Customer,Branch
+CHN01127,15671655,8/22/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01128,15672594,8/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01129,15687162,8/22/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN01130,15698953,8/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01131,15720929,8/22/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01132,15738181,8/22/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN01133,15759874,8/22/2025,Relocation,Exit Survey,Customer,Online Banking
+CHN01134,15765300,8/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01135,15782939,8/22/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01136,15797767,8/22/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN01137,15600991,8/23/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN01138,15604138,8/23/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01139,15648881,8/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01140,15662426,8/23/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01141,15669414,8/23/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01142,15704763,8/23/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01143,15746553,8/23/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01144,15753332,8/23/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01145,15772412,8/23/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01146,15778154,8/23/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN01147,15787255,8/23/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01148,15792525,8/23/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01149,15621210,8/24/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01150,15659800,8/24/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN01151,15703037,8/24/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN01152,15709016,8/24/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN01153,15777060,8/24/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01154,15810390,8/24/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN01155,15582910,8/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01156,15628219,8/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01157,15645271,8/25/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01158,15695339,8/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01159,15705009,8/25/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN01160,15723950,8/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01161,15782688,8/25/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01162,15793070,8/25/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01163,15594391,8/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01164,15619608,8/26/2025,High Fees,Branch Form,Customer,Branch
+CHN01165,15630698,8/26/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01166,15658929,8/26/2025,Product Complexity,Call Center Note,Customer,Online Banking
+CHN01167,15663441,8/26/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01168,15694129,8/26/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01169,15711446,8/26/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01170,15714575,8/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01171,15729110,8/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01172,15737832,8/26/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01173,15740104,8/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01174,15809286,8/26/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01175,15814405,8/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01176,15581198,8/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01177,15586133,8/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01178,15592000,8/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01179,15607312,8/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01180,15621004,8/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01181,15680278,8/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01182,15696852,8/27/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01183,15724321,8/27/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01184,15724863,8/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01185,15658577,8/28/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01186,15663134,8/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01187,15677317,8/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01188,15749638,8/28/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01189,15777459,8/28/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN01190,15796074,8/28/2025,High Fees,Branch Form,Customer,Online Banking
+CHN01191,15583073,9/12/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01192,15585901,9/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01193,15603170,9/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01194,15633194,9/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01195,15669253,9/12/2025,High Fees,Call Center Note,Customer,Branch
+CHN01196,15673971,9/12/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01197,15700487,9/12/2025,High Fees,Branch Form,Customer,Online Banking
+CHN01198,15709941,9/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01199,15731951,9/12/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN01200,15746012,9/12/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01201,15757811,9/12/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01202,15763683,9/12/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01203,15777873,9/12/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01204,15800061,9/12/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01205,15813946,9/12/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN01206,15566708,9/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01207,15579334,9/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01208,15585853,9/13/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN01209,15610446,9/13/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01210,15617486,9/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01211,15641934,9/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01212,15650026,9/13/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN01213,15653776,9/13/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01214,15655410,9/13/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01215,15658969,9/13/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01216,15701319,9/13/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN01217,15701537,9/13/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN01218,15722991,9/13/2025,High Fees,Branch Form,Customer,Branch
+CHN01219,15746569,9/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01220,15753549,9/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01221,15772559,9/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01222,15796993,9/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01223,15565706,9/14/2025,High Fees,Branch Form,Customer,Branch
+CHN01224,15567980,9/14/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN01225,15579706,9/14/2025,Switched Primary Bank,Branch Form,Customer,Call Center
+CHN01226,15590241,9/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01227,15600974,9/14/2025,High Fees,Exit Survey,Customer,Branch
+CHN01228,15623944,9/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01229,15684269,9/14/2025,Poor Service,Branch Form,Customer,Branch
+CHN01230,15708867,9/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01231,15748499,9/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01232,15768763,9/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01233,15774192,9/14/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN01234,15774358,9/14/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01235,15775306,9/14/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01236,15789563,9/14/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01237,15800434,9/14/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01238,15807663,9/14/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN01239,15587066,9/15/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN01240,15589076,9/15/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01241,15592387,9/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01242,15641359,9/15/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01243,15645511,9/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01244,15649487,9/15/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01245,15711618,9/15/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01246,15715673,9/15/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01247,15720774,9/15/2025,Relocation,Branch Form,Customer,Branch
+CHN01248,15728963,9/15/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01249,15732644,9/15/2025,Relocation,Exit Survey,Customer,Branch
+CHN01250,15747503,9/15/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01251,15778975,9/15/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01252,15797900,9/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01253,15574012,9/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01254,15582741,9/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01255,15584113,9/16/2025,Life Event/Financial Need,Branch Form,Customer,Mobile App
+CHN01256,15595324,9/16/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN01257,15612350,9/16/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01258,15621083,9/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01259,15640074,9/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01260,15692750,9/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01261,15701936,9/16/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01262,15704583,9/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01263,15736078,9/16/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01264,15743871,9/16/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01265,15747534,9/16/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN01266,15757952,9/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01267,15765982,9/16/2025,High Fees,Call Center Note,Customer,Branch
+CHN01268,15570087,9/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01269,15600934,9/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01270,15650424,9/17/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN01271,15669987,9/17/2025,High Fees,Exit Survey,Customer,Branch
+CHN01272,15686835,9/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01273,15712551,9/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01274,15754940,9/17/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01275,15759618,9/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01276,15773013,9/17/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01277,15793307,9/17/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01278,15584536,9/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01279,15588859,9/18/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01280,15681206,9/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01281,15701301,9/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01282,15749401,9/18/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01283,15773283,9/18/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01284,15779492,9/18/2025,Poor Service,Branch Form,Customer,Branch
+CHN01285,15815271,9/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01286,15567506,9/19/2025,Relocation,Exit Survey,Customer,Call Center
+CHN01287,15575147,9/19/2025,Product Complexity,Call Center Note,Customer,Mobile App
+CHN01288,15584156,9/19/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN01289,15593778,9/19/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN01290,15619343,9/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01291,15666297,9/19/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01292,15671256,9/19/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN01293,15672912,9/19/2025,Relocation,Exit Survey,Customer,Call Center
+CHN01294,15675964,9/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01295,15677052,9/19/2025,Life Event/Financial Need,Branch Form,Customer,Mobile App
+CHN01296,15686463,9/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01297,15707968,9/19/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01298,15719377,9/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01299,15784320,9/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01300,15809826,9/19/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN01301,15568819,9/20/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01302,15577107,9/20/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01303,15578297,9/20/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01304,15653849,9/20/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01305,15694408,9/20/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01306,15713655,9/20/2025,Product Complexity,Call Center Note,Customer,Mobile App
+CHN01307,15715142,9/20/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01308,15738907,9/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01309,15748660,9/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01310,15757306,9/20/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN01311,15773972,9/20/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN01312,15812607,9/20/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01313,15569682,9/21/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN01314,15571059,9/21/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01315,15606755,9/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01316,15608246,9/21/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01317,15624388,9/21/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01318,15654562,9/21/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01319,15661409,9/21/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01320,15720637,9/21/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01321,15738605,9/21/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN01322,15746199,9/21/2025,Fraud/Security Incident,Exit Survey,Customer,Online Banking
+CHN01323,15815095,9/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01324,15592773,9/22/2025,Life Event/Financial Need,Call Center Note,Customer,Call Center
+CHN01325,15594340,9/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01326,15597949,9/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01327,15687001,9/22/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01328,15721658,9/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01329,15786463,9/22/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01330,15789611,9/22/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01331,15797751,9/22/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01332,15601811,9/23/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01333,15640454,9/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01334,15649292,9/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01335,15654772,9/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01336,15658768,9/23/2025,High Fees,Exit Survey,Customer,Branch
+CHN01337,15691287,9/23/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01338,15701738,9/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01339,15735270,9/23/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN01340,15737071,9/23/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN01341,15749103,9/23/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01342,15782608,9/23/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN01343,15787907,9/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01344,15791216,9/23/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01345,15806688,9/23/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN01346,15809736,9/23/2025,High Fees,Call Center Note,Customer,Branch
+CHN01347,15621611,9/24/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01348,15625706,9/24/2025,High Fees,Branch Form,Customer,Branch
+CHN01349,15633930,9/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01350,15649121,9/24/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN01351,15671591,9/24/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01352,15732917,9/24/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN01353,15757535,9/24/2025,Relocation,Branch Form,Customer,Branch
+CHN01354,15790630,9/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01355,15583580,9/25/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01356,15616859,9/25/2025,High Fees,Call Center Note,Customer,Branch
+CHN01357,15641312,9/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01358,15646082,9/25/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN01359,15646190,9/25/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01360,15664270,9/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01361,15689781,9/25/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01362,15696287,9/25/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01363,15734610,9/25/2025,High Fees,Exit Survey,Customer,Branch
+CHN01364,15743532,9/25/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01365,15744582,9/25/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN01366,15781619,9/25/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01367,15792986,9/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01368,15591740,9/26/2025,Product Complexity,Branch Form,Customer,Branch
+CHN01369,15593510,9/26/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01370,15596870,9/26/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01371,15608528,9/26/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN01372,15636624,9/26/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN01373,15637876,9/26/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN01374,15686670,9/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01375,15722632,9/26/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01376,15744873,9/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01377,15769064,9/26/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01378,15578809,9/27/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01379,15605275,9/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01380,15629985,9/27/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN01381,15651581,9/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01382,15651627,9/27/2025,Relocation,Exit Survey,Customer,Call Center
+CHN01383,15654859,9/27/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01384,15661629,9/27/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01385,15661723,9/27/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01386,15664543,9/27/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01387,15687658,9/27/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01388,15707362,9/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01389,15723864,9/27/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01390,15731790,9/27/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01391,15768151,9/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01392,15583863,9/28/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN01393,15588372,9/28/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01394,15603135,9/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01395,15611767,9/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01396,15674922,9/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01397,15713774,9/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01398,15740487,9/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01399,15756751,9/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01400,15775912,9/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01401,15785705,9/28/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01402,15803202,9/28/2025,Relocation,Branch Form,Customer,Mobile App
+CHN01403,15808386,9/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01404,15582892,10/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01405,15596800,10/12/2025,Relocation,Branch Form,Customer,Mobile App
+CHN01406,15618936,10/12/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01407,15641675,10/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01408,15646372,10/12/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01409,15655360,10/12/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01410,15664001,10/12/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01411,15759387,10/12/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01412,15776494,10/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01413,15593094,10/13/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01414,15637690,10/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01415,15643188,10/13/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01416,15656683,10/13/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN01417,15670823,10/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01418,15671769,10/13/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01419,15694556,10/13/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01420,15702912,10/13/2025,High Fees,Exit Survey,Customer,Branch
+CHN01421,15730076,10/13/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01422,15730793,10/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01423,15756804,10/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01424,15578045,10/14/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN01425,15608381,10/14/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01426,15642162,10/14/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01427,15645355,10/14/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01428,15689328,10/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01429,15692575,10/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01430,15720559,10/14/2025,High Fees,Call Center Note,Customer,Branch
+CHN01431,15728669,10/14/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01432,15728917,10/14/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01433,15735572,10/14/2025,Poor Service,Branch Form,Customer,Branch
+CHN01434,15739578,10/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01435,15740406,10/14/2025,Fraud/Security Incident,Call Center Note,Customer,Online Banking
+CHN01436,15779581,10/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01437,15788291,10/14/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01438,15790113,10/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01439,15808868,10/14/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01440,15593178,10/15/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01441,15607133,10/15/2025,Life Event/Financial Need,Call Center Note,Customer,Mobile App
+CHN01442,15636089,10/15/2025,Product Complexity,Branch Form,Customer,Online Banking
+CHN01443,15641782,10/15/2025,High Fees,Branch Form,Customer,Online Banking
+CHN01444,15664668,10/15/2025,Life Event/Financial Need,Call Center Note,Customer,Mobile App
+CHN01445,15672056,10/15/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN01446,15678284,10/15/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01447,15687491,10/15/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01448,15690182,10/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01449,15692142,10/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01450,15706799,10/15/2025,Switched Primary Bank,Branch Form,Customer,Call Center
+CHN01451,15707674,10/15/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01452,15715750,10/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01453,15737267,10/15/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01454,15747323,10/15/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN01455,15750731,10/15/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN01456,15769959,10/15/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01457,15570533,10/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01458,15612494,10/16/2025,Fraud/Security Incident,Exit Survey,Customer,Branch
+CHN01459,15646513,10/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01460,15651554,10/16/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01461,15670898,10/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01462,15702462,10/16/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN01463,15706458,10/16/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01464,15759067,10/16/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN01465,15782468,10/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01466,15785373,10/16/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01467,15568963,10/17/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01468,15571928,10/17/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01469,15609558,10/17/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01470,15618703,10/17/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN01471,15662698,10/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01472,15679453,10/17/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01473,15691785,10/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01474,15753092,10/17/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN01475,15779862,10/17/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01476,15793688,10/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01477,15810444,10/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01478,15606097,10/18/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01479,15617197,10/18/2025,Relocation,Exit Survey,Customer,Branch
+CHN01480,15626787,10/18/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN01481,15632051,10/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01482,15684868,10/18/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN01483,15686099,10/18/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01484,15713975,10/18/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01485,15738318,10/18/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01486,15752801,10/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01487,15773723,10/18/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01488,15774936,10/18/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01489,15783019,10/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01490,15795990,10/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01491,15806808,10/18/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN01492,15566495,10/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01493,15566531,10/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01494,15584091,10/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01495,15595039,10/19/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01496,15601659,10/19/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01497,15619304,10/19/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN01498,15625426,10/19/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01499,15625545,10/19/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01500,15629094,10/19/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01501,15634950,10/19/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01502,15699309,10/19/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01503,15721007,10/19/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01504,15784526,10/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01505,15785358,10/19/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01506,15787189,10/19/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01507,15788131,10/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01508,15791373,10/19/2025,Life Event/Financial Need,Branch Form,Customer,Online Banking
+CHN01509,15812893,10/19/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01510,15814675,10/19/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01511,15642001,10/20/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN01512,15649853,10/20/2025,Fraud/Security Incident,Exit Survey,Customer,Online Banking
+CHN01513,15657349,10/20/2025,Fraud/Security Incident,Call Center Note,Customer,Online Banking
+CHN01514,15663194,10/20/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01515,15666548,10/20/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN01516,15713440,10/20/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN01517,15720636,10/20/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01518,15750545,10/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01519,15757559,10/20/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01520,15776233,10/20/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN01521,15804853,10/20/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01522,15587233,10/21/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN01523,15591986,10/21/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01524,15661626,10/21/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01525,15716085,10/21/2025,Relocation,Branch Form,Customer,Online Banking
+CHN01526,15733777,10/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01527,15752026,10/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01528,15757759,10/21/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN01529,15778418,10/21/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01530,15789158,10/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01531,15800083,10/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01532,15806256,10/21/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01533,15808557,10/21/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN01534,15569807,10/22/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01535,15571586,10/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01536,15600337,10/22/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01537,15607275,10/22/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN01538,15625080,10/22/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01539,15680303,10/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01540,15692443,10/22/2025,Relocation,Branch Form,Customer,Mobile App
+CHN01541,15724251,10/22/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01542,15739972,10/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01543,15766575,10/22/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01544,15788776,10/22/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN01545,15804709,10/22/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01546,15808544,10/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01547,15603565,10/23/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN01548,15605742,10/23/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01549,15609011,10/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01550,15710543,10/23/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01551,15723717,10/23/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01552,15726494,10/23/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN01553,15730433,10/23/2025,Product Complexity,Call Center Note,Customer,Mobile App
+CHN01554,15759284,10/23/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01555,15760446,10/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01556,15772528,10/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01557,15775891,10/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01558,15791867,10/23/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01559,15614168,10/24/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01560,15627995,10/24/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01561,15686974,10/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01562,15693764,10/24/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01563,15710315,10/24/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01564,15711455,10/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01565,15731555,10/24/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01566,15743007,10/24/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01567,15753110,10/24/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01568,15800031,10/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01569,15579212,10/25/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01570,15586236,10/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01571,15647292,10/25/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN01572,15661670,10/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01573,15662884,10/25/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01574,15668248,10/25/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN01575,15678034,10/25/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01576,15684669,10/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01577,15688951,10/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01578,15689526,10/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01579,15761168,10/25/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01580,15774151,10/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01581,15781598,10/25/2025,High Fees,Call Center Note,Customer,Mobile App
+CHN01582,15575935,10/26/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN01583,15606115,10/26/2025,Life Event/Financial Need,Branch Form,Customer,Mobile App
+CHN01584,15635435,10/26/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01585,15641366,10/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01586,15670374,10/26/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN01587,15751455,10/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01588,15775294,10/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01589,15566563,10/27/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01590,15576065,10/27/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01591,15590201,10/27/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01592,15615050,10/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01593,15634551,10/27/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01594,15647725,10/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01595,15686236,10/27/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01596,15710743,10/27/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01597,15716381,10/27/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01598,15751203,10/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01599,15759436,10/27/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01600,15813168,10/27/2025,High Fees,Branch Form,Customer,Branch
+CHN01601,15585066,10/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01602,15645572,10/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01603,15689351,10/28/2025,Life Event/Financial Need,Exit Survey,Customer,Call Center
+CHN01604,15776348,10/28/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN01605,15791674,10/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01606,15803456,10/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01607,15804586,10/28/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01608,15804797,10/28/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01609,15578141,11/12/2025,Product Complexity,Branch Form,Customer,Mobile App
+CHN01610,15582129,11/12/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01611,15591010,11/12/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01612,15612092,11/12/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN01613,15701439,11/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01614,15716994,11/12/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01615,15736069,11/12/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01616,15745399,11/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01617,15791053,11/12/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN01618,15809137,11/12/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01619,15575119,11/13/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01620,15597914,11/13/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN01621,15608701,11/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01622,15642824,11/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01623,15700212,11/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01624,15702601,11/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01625,15725665,11/13/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01626,15736008,11/13/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01627,15755405,11/13/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN01628,15766683,11/13/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01629,15799626,11/13/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01630,15804919,11/13/2025,High Fees,Branch Form,Customer,Call Center
+CHN01631,15639946,11/14/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01632,15659736,11/14/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01633,15775886,11/14/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01634,15796764,11/14/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01635,15572050,11/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01636,15583137,11/15/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01637,15588419,11/15/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01638,15603465,11/15/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01639,15617331,11/15/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01640,15640034,11/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01641,15648362,11/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01642,15659567,11/15/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01643,15678497,11/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01644,15689341,11/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01645,15707861,11/15/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01646,15720687,11/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01647,15736420,11/15/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN01648,15744044,11/15/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01649,15750156,11/15/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01650,15774401,11/15/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN01651,15793478,11/15/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01652,15799966,11/15/2025,Relocation,Call Center Note,Customer,Call Center
+CHN01653,15583392,11/16/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01654,15588248,11/16/2025,Product Complexity,Call Center Note,Customer,Online Banking
+CHN01655,15592736,11/16/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01656,15640507,11/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01657,15648967,11/16/2025,Poor Service,Branch Form,Customer,Branch
+CHN01658,15688849,11/16/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01659,15742091,11/16/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN01660,15567630,11/17/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01661,15567860,11/17/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01662,15585287,11/17/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01663,15591107,11/17/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01664,15610343,11/17/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01665,15630592,11/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01666,15643158,11/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01667,15665283,11/17/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01668,15666095,11/17/2025,Better Rate Elsewhere,Branch Form,Customer,Call Center
+CHN01669,15672144,11/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01670,15685329,11/17/2025,Life Event/Financial Need,Call Center Note,Customer,Call Center
+CHN01671,15733966,11/17/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01672,15738501,11/17/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01673,15749068,11/17/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01674,15765694,11/17/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01675,15766826,11/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01676,15778149,11/17/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01677,15807993,11/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01678,15814930,11/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01679,15606386,11/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01680,15618255,11/18/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01681,15628767,11/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01682,15650575,11/18/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01683,15658982,11/18/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01684,15668889,11/18/2025,Life Event/Financial Need,Call Center Note,Customer,Online Banking
+CHN01685,15697510,11/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01686,15728706,11/18/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01687,15760456,11/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01688,15776156,11/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01689,15792668,11/18/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01690,15801336,11/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01691,15809837,11/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01692,15586479,11/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01693,15607537,11/19/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01694,15657957,11/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01695,15659651,11/19/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01696,15662243,11/19/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01697,15691817,11/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01698,15706232,11/19/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01699,15710105,11/19/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN01700,15744517,11/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01701,15762277,11/19/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01702,15778395,11/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01703,15570289,11/20/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01704,15588670,11/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01705,15590810,11/20/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01706,15601857,11/20/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01707,15615797,11/20/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01708,15623499,11/20/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01709,15639117,11/20/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN01710,15651264,11/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01711,15683124,11/20/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01712,15691513,11/20/2025,High Fees,Call Center Note,Customer,Branch
+CHN01713,15694456,11/20/2025,Life Event/Financial Need,Branch Form,Customer,Branch
+CHN01714,15700394,11/20/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01715,15724076,11/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01716,15762169,11/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01717,15787470,11/20/2025,Fraud/Security Incident,Branch Form,Customer,Online Banking
+CHN01718,15812210,11/20/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01719,15566988,11/21/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01720,15585865,11/21/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01721,15592751,11/21/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01722,15623107,11/21/2025,Product Complexity,Exit Survey,Customer,Branch
+CHN01723,15657284,11/21/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01724,15705953,11/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01725,15709994,11/21/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01726,15716609,11/21/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01727,15744689,11/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01728,15744942,11/21/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01729,15760294,11/21/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01730,15765518,11/21/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01731,15789560,11/21/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01732,15797081,11/21/2025,Product Complexity,Call Center Note,Customer,Online Banking
+CHN01733,15807728,11/21/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01734,15567778,11/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01735,15598744,11/22/2025,Product Complexity,Branch Form,Customer,Call Center
+CHN01736,15603554,11/22/2025,Product Complexity,Call Center Note,Customer,Online Banking
+CHN01737,15621423,11/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01738,15637599,11/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01739,15647306,11/22/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN01740,15674541,11/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01741,15705860,11/22/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01742,15710034,11/22/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01743,15712807,11/22/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01744,15718765,11/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01745,15772073,11/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01746,15772337,11/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01747,15776545,11/22/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN01748,15812513,11/22/2025,Relocation,Exit Survey,Customer,Branch
+CHN01749,15582714,11/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01750,15613749,11/23/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01751,15619972,11/23/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01752,15625175,11/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01753,15644200,11/23/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN01754,15644361,11/23/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01755,15651823,11/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01756,15654700,11/23/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01757,15690829,11/23/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01758,15692291,11/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01759,15699095,11/23/2025,Product Complexity,Branch Form,Customer,Online Banking
+CHN01760,15708212,11/23/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01761,15725906,11/23/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01762,15728564,11/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01763,15755262,11/23/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN01764,15793455,11/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01765,15807120,11/23/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01766,15585580,11/24/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01767,15594515,11/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01768,15606273,11/24/2025,Poor Service,Branch Form,Customer,Branch
+CHN01769,15650591,11/24/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01770,15704284,11/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01771,15769246,11/24/2025,Poor Service,Branch Form,Customer,Online Banking
+CHN01772,15801832,11/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01773,15807008,11/24/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01774,15602282,11/25/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01775,15631305,11/25/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01776,15642530,11/25/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01777,15660505,11/25/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01778,15707596,11/25/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01779,15735909,11/25/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN01780,15737047,11/25/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01781,15743245,11/25/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01782,15761053,11/25/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01783,15768137,11/25/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01784,15772243,11/25/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01785,15805637,11/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01786,15612095,11/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01787,15622518,11/26/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01788,15632280,11/26/2025,Relocation,Exit Survey,Customer,Online Banking
+CHN01789,15656822,11/26/2025,Switched Primary Bank,Branch Form,Customer,Call Center
+CHN01790,15662751,11/26/2025,Life Event/Financial Need,Branch Form,Customer,Call Center
+CHN01791,15663446,11/26/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN01792,15674551,11/26/2025,High Fees,Exit Survey,Customer,Branch
+CHN01793,15711219,11/26/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01794,15738148,11/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN01795,15750335,11/26/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01796,15753337,11/26/2025,Product Complexity,Exit Survey,Customer,Mobile App
+CHN01797,15773276,11/26/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01798,15775295,11/26/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01799,15777553,11/26/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01800,15797381,11/26/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN01801,15585985,11/27/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01802,15593283,11/27/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01803,15611729,11/27/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN01804,15612525,11/27/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01805,15640521,11/27/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN01806,15664907,11/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01807,15677796,11/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01808,15696989,11/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01809,15726403,11/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01810,15727811,11/27/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01811,15729201,11/27/2025,High Fees,Exit Survey,Customer,Branch
+CHN01812,15744607,11/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01813,15757607,11/27/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01814,15797475,11/27/2025,Poor Service,Branch Form,Customer,Call Center
+CHN01815,15812616,11/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN01816,15577178,11/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01817,15592816,11/28/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01818,15607314,11/28/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01819,15633043,11/28/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01820,15636330,11/28/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01821,15647838,11/28/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01822,15648577,11/28/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01823,15680706,11/28/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01824,15745326,11/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01825,15756026,11/28/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01826,15761294,11/28/2025,Switched Primary Bank,Call Center Note,Customer,Call Center
+CHN01827,15765257,11/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN01828,15767474,11/28/2025,Relocation,Exit Survey,Customer,Branch
+CHN01829,15707637,12/12/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01830,15713370,12/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01831,15761487,12/12/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01832,15772781,12/12/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01833,15782210,12/12/2025,Dormant - Auto Closed,System,Bank,System
+CHN01834,15788068,12/12/2025,Poor Service,Branch Form,Customer,Mobile App
+CHN01835,15587507,12/13/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01836,15652030,12/13/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01837,15654531,12/13/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01838,15665159,12/13/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01839,15760865,12/13/2025,Dormant - Auto Closed,System,Bank,System
+CHN01840,15776936,12/13/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01841,15784124,12/13/2025,Relocation,Exit Survey,Customer,Branch
+CHN01842,15812888,12/13/2025,Relocation,Branch Form,Customer,Mobile App
+CHN01843,15593834,12/14/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01844,15606641,12/14/2025,Switched Primary Bank,Exit Survey,Customer,Call Center
+CHN01845,15633112,12/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01846,15656086,12/14/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01847,15660316,12/14/2025,High Fees,Call Center Note,Customer,Call Center
+CHN01848,15683930,12/14/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01849,15708063,12/14/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01850,15713426,12/14/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01851,15720155,12/14/2025,Better Rate Elsewhere,Branch Form,Customer,Online Banking
+CHN01852,15728224,12/14/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01853,15734762,12/14/2025,Life Event/Financial Need,Call Center Note,Customer,Call Center
+CHN01854,15747208,12/14/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01855,15749328,12/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01856,15787529,12/14/2025,Dormant - Auto Closed,System,Bank,System
+CHN01857,15815656,12/14/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01858,15587038,12/15/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01859,15605534,12/15/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01860,15609070,12/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01861,15611058,12/15/2025,Product Complexity,Call Center Note,Customer,Branch
+CHN01862,15624641,12/15/2025,Relocation,Exit Survey,Customer,Branch
+CHN01863,15635141,12/15/2025,Relocation,Call Center Note,Customer,Branch
+CHN01864,15669411,12/15/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01865,15669899,12/15/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01866,15718465,12/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01867,15723488,12/15/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01868,15724154,12/15/2025,Dormant - Auto Closed,System,Bank,System
+CHN01869,15746515,12/15/2025,High Fees,Branch Form,Customer,Call Center
+CHN01870,15810723,12/15/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN01871,15815040,12/15/2025,Relocation,Exit Survey,Customer,Mobile App
+CHN01872,15566030,12/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01873,15582849,12/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01874,15628936,12/16/2025,Relocation,Branch Form,Customer,Mobile App
+CHN01875,15633608,12/16/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01876,15641860,12/16/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01877,15648794,12/16/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01878,15697801,12/16/2025,Relocation,Exit Survey,Customer,Call Center
+CHN01879,15704657,12/16/2025,Dormant - Auto Closed,System,Bank,System
+CHN01880,15718289,12/16/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01881,15733361,12/16/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01882,15789313,12/16/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01883,15599211,12/17/2025,Life Event/Financial Need,Branch Form,Customer,Mobile App
+CHN01884,15605020,12/17/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01885,15624820,12/17/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01886,15632882,12/17/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01887,15645371,12/17/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01888,15651900,12/17/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN01889,15663650,12/17/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01890,15719991,12/17/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN01891,15739592,12/17/2025,Dormant - Auto Closed,System,Bank,System
+CHN01892,15752342,12/17/2025,Poor Service,Exit Survey,Customer,Branch
+CHN01893,15763108,12/17/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01894,15781272,12/17/2025,Fraud/Security Incident,Branch Form,Customer,Branch
+CHN01895,15809178,12/17/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01896,15579617,12/18/2025,Fraud/Security Incident,Call Center Note,Customer,Mobile App
+CHN01897,15580148,12/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01898,15601012,12/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01899,15631189,12/18/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN01900,15643024,12/18/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01901,15680201,12/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01902,15693864,12/18/2025,Dormant - Auto Closed,System,Bank,System
+CHN01903,15721507,12/18/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01904,15726720,12/18/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01905,15743817,12/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01906,15785782,12/18/2025,High Fees,Branch Form,Customer,Online Banking
+CHN01907,15789109,12/18/2025,Poor Service,Exit Survey,Customer,Online Banking
+CHN01908,15802593,12/18/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01909,15569249,12/19/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01910,15569976,12/19/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01911,15584620,12/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Online Banking
+CHN01912,15588955,12/19/2025,Product Complexity,Exit Survey,Customer,Online Banking
+CHN01913,15605072,12/19/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01914,15669887,12/19/2025,Dormant - Auto Closed,System,Bank,System
+CHN01915,15694666,12/19/2025,Poor Service,Call Center Note,Customer,Mobile App
+CHN01916,15731148,12/19/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01917,15801436,12/19/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01918,15592583,12/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01919,15596671,12/20/2025,Relocation,Call Center Note,Customer,Call Center
+CHN01920,15657829,12/20/2025,High Fees,Exit Survey,Customer,Online Banking
+CHN01921,15708504,12/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01922,15712536,12/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01923,15726179,12/20/2025,Dormant - Auto Closed,System,Bank,System
+CHN01924,15727868,12/20/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN01925,15761018,12/20/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01926,15789425,12/20/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01927,15585249,12/21/2025,Relocation,Call Center Note,Customer,Branch
+CHN01928,15596303,12/21/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01929,15622897,12/21/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN01930,15633233,12/21/2025,Poor Service,Call Center Note,Customer,Online Banking
+CHN01931,15659366,12/21/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01932,15694765,12/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01933,15704209,12/21/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01934,15713826,12/21/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01935,15714391,12/21/2025,Dormant - Auto Closed,System,Bank,System
+CHN01936,15719508,12/21/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01937,15749519,12/21/2025,High Fees,Branch Form,Customer,Call Center
+CHN01938,15774586,12/21/2025,Switched Primary Bank,Call Center Note,Customer,Online Banking
+CHN01939,15780254,12/21/2025,Fraud/Security Incident,Branch Form,Customer,Online Banking
+CHN01940,15574331,12/22/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN01941,15612139,12/22/2025,Switched Primary Bank,Call Center Note,Customer,Mobile App
+CHN01942,15627876,12/22/2025,Switched Primary Bank,Branch Form,Customer,Branch
+CHN01943,15655175,12/22/2025,High Fees,Exit Survey,Customer,Call Center
+CHN01944,15673439,12/22/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01945,15701121,12/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01946,15702541,12/22/2025,Relocation,Exit Survey,Customer,Call Center
+CHN01947,15726855,12/22/2025,Better Rate Elsewhere,Call Center Note,Customer,Call Center
+CHN01948,15741336,12/22/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01949,15783030,12/22/2025,Poor Service,Branch Form,Customer,Branch
+CHN01950,15787693,12/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01951,15804131,12/22/2025,Dormant - Auto Closed,System,Bank,System
+CHN01952,15571221,12/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01953,15587174,12/23/2025,Relocation,Branch Form,Customer,Mobile App
+CHN01954,15587647,12/23/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01955,15596761,12/23/2025,Poor Service,Call Center Note,Customer,Branch
+CHN01956,15611318,12/23/2025,Poor Service,Exit Survey,Customer,Mobile App
+CHN01957,15625824,12/23/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN01958,15640852,12/23/2025,Poor Service,Call Center Note,Customer,Call Center
+CHN01959,15668774,12/23/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN01960,15679738,12/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01961,15690007,12/23/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN01962,15714241,12/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01963,15717398,12/23/2025,High Fees,Branch Form,Customer,Call Center
+CHN01964,15717560,12/23/2025,Better Rate Elsewhere,Branch Form,Customer,Branch
+CHN01965,15782418,12/23/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01966,15794580,12/23/2025,Dormant - Auto Closed,System,Bank,System
+CHN01967,15591047,12/24/2025,Switched Primary Bank,Branch Form,Customer,Mobile App
+CHN01968,15606944,12/24/2025,High Fees,Call Center Note,Customer,Online Banking
+CHN01969,15612207,12/24/2025,Product Complexity,Call Center Note,Customer,Call Center
+CHN01970,15613699,12/24/2025,Relocation,Call Center Note,Customer,Branch
+CHN01971,15613772,12/24/2025,High Fees,Branch Form,Customer,Branch
+CHN01972,15622532,12/24/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN01973,15626008,12/24/2025,High Fees,Branch Form,Customer,Call Center
+CHN01974,15644179,12/24/2025,Better Rate Elsewhere,Call Center Note,Customer,Mobile App
+CHN01975,15650488,12/24/2025,Relocation,Branch Form,Customer,Online Banking
+CHN01976,15658475,12/24/2025,Relocation,Branch Form,Customer,Branch
+CHN01977,15675380,12/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01978,15675794,12/24/2025,Better Rate Elsewhere,Branch Form,Customer,Mobile App
+CHN01979,15678201,12/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01980,15688409,12/24/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN01981,15688691,12/24/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01982,15712403,12/24/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01983,15722246,12/24/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN01984,15748597,12/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01985,15782096,12/24/2025,Dormant - Auto Closed,System,Bank,System
+CHN01986,15813590,12/24/2025,High Fees,Branch Form,Customer,Branch
+CHN01987,15574692,12/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01988,15582033,12/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01989,15604093,12/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN01990,15647385,12/25/2025,Relocation,Exit Survey,Customer,Branch
+CHN01991,15648075,12/25/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN01992,15662736,12/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01993,15676519,12/25/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN01994,15732061,12/25/2025,Better Rate Elsewhere,Call Center Note,Customer,Branch
+CHN01995,15737795,12/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01996,15772329,12/25/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN01997,15813659,12/25/2025,Dormant - Auto Closed,System,Bank,System
+CHN01998,15583353,12/26/2025,Switched Primary Bank,Exit Survey,Customer,Online Banking
+CHN01999,15591091,12/26/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN02000,15606613,12/26/2025,Relocation,Branch Form,Customer,Branch
+CHN02001,15623989,12/26/2025,Switched Primary Bank,Call Center Note,Customer,Branch
+CHN02002,15636454,12/26/2025,Unknown/Not Provided,Not Captured,Customer,Branch
+CHN02003,15651674,12/26/2025,Life Event/Financial Need,Call Center Note,Customer,Branch
+CHN02004,15661162,12/26/2025,Fraud/Security Incident,Exit Survey,Customer,Call Center
+CHN02005,15685290,12/26/2025,Better Rate Elsewhere,Call Center Note,Customer,Online Banking
+CHN02006,15700627,12/26/2025,Life Event/Financial Need,Exit Survey,Customer,Online Banking
+CHN02007,15711314,12/26/2025,Unknown/Not Provided,Not Captured,Customer,Mobile App
+CHN02008,15758845,12/26/2025,Dormant - Auto Closed,System,Bank,System
+CHN02009,15798895,12/26/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
+CHN02010,15804038,12/26/2025,Switched Primary Bank,Branch Form,Customer,Online Banking
+CHN02011,15605037,12/27/2025,Switched Primary Bank,Exit Survey,Customer,Mobile App
+CHN02012,15665053,12/27/2025,Poor Service,Exit Survey,Customer,Branch
+CHN02013,15673238,12/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN02014,15679551,12/27/2025,Poor Service,Exit Survey,Customer,Call Center
+CHN02015,15698902,12/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN02016,15702571,12/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN02017,15704168,12/27/2025,Unknown/Not Provided,Not Captured,Customer,Online Banking
+CHN02018,15710689,12/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN02019,15724161,12/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN02020,15780038,12/27/2025,Dormant - Auto Closed,System,Bank,System
+CHN02021,15581036,12/28/2025,High Fees,Exit Survey,Customer,Mobile App
+CHN02022,15595842,12/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Call Center
+CHN02023,15605059,12/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN02024,15629299,12/28/2025,High Fees,Exit Survey,Customer,Branch
+CHN02025,15642391,12/28/2025,Product Complexity,Exit Survey,Customer,Call Center
+CHN02026,15661034,12/28/2025,Fraud/Security Incident,Branch Form,Customer,Call Center
+CHN02027,15692929,12/28/2025,Fraud/Security Incident,Call Center Note,Customer,Call Center
+CHN02028,15722965,12/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Branch
+CHN02029,15724858,12/28/2025,Unknown/Not Provided,Not Captured,Customer,Call Center
+CHN02030,15735878,12/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN02031,15743193,12/28/2025,Switched Primary Bank,Exit Survey,Customer,Branch
+CHN02032,15751561,12/28/2025,Dormant - Auto Closed,System,Bank,System
+CHN02033,15755241,12/28/2025,Life Event/Financial Need,Exit Survey,Customer,Branch
+CHN02034,15782360,12/28/2025,Poor Service,Call Center Note,Customer,Branch
+CHN02035,15787835,12/28/2025,High Fees,Branch Form,Customer,Branch
+CHN02036,15792473,12/28/2025,Poor Service,Exit Survey,Customer,Branch
+CHN02037,15805303,12/28/2025,Better Rate Elsewhere,Exit Survey,Customer,Mobile App
