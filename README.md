@@ -2,7 +2,7 @@
 
 End-to-end analysis of bank customer churn using **SQL, Python, and Power BI** to identify the factors associated with churn and possible early warning signals.
 
-![Power BI dashboard](images/dashboard.png)
+![Power BI dashboard](bank-churn-analysis/dashboard.png)
 
 ## Key Results
 
@@ -79,7 +79,7 @@ The 3 and 4 product segments are small.
 
 **Transaction trend:** average monthly transactions of churned customers fell from 4.4 (M-6) to 1.8 (M-1), a 59% drop. Customers who did not churn rose from 4.7 to 5.4.
 
-![Transaction trend before churn](images/transaction_trend.png)
+![Transaction trend before churn](bank-churn-analysis/transaction_trend.png)
 
 ## Recommendations
 
